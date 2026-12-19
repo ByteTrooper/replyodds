@@ -88,7 +88,7 @@ def render_page(r):
     body = f"""
       <h1>What actually happens after you apply.</h1>
       <p class="sub">Every other tool reads the posting. This one reads the pipeline behind it: how many people applied, how many the recruiter actually touched, how many were shortlisted, how many were rejected, and what the platform's whole funnel looks like. None of that is visible from a job board.</p>
-      <div class="prov">Real hirist MCP data, pulled {esc(r['pulled_at'])} by <code>python -m replyodds pull</code> from {esc(r['source'])}. The key never touches this page or this repo. {esc(FICTION)}</div>
+      <div class="prov">Real hirist MCP data, pulled {esc(r['pulled_at'])} by <code>tools/pull_mcp.py</code> from {esc(r['source'])}. The key never touches this page or this repo. {esc(FICTION)}</div>
     
       <h2>The whole platform, in one bar</h2>
       <div class="grid">
