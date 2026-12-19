@@ -90,7 +90,7 @@ def render_page(r):
         acted = t - c.get('Applied', 0)
         pool = (j.get('pool') or {}).get('applicants') or []
         rows += ("<tr><td><b>" + esc(j['title'])[:60] + "</b><br><span class='sub' style='font-size:12px'>" +
-                 esc(j.get('company')) + " / " + esc(j.get('cities')) + "</span></td>" +
+                 esc(j.get('company')) + ((" / " + esc(j.get('cities'))) if j.get('cities') else "") + "</span></td>" +
                  f"<td class='money'>{t:,}</td>" +
                  f"<td class='money'>{acted:,}<br><span class='sub' style='font-size:11px'>{100*acted/t:.1f}%</span></td>" +
                  f"<td class='money'>{c.get('Shortlisted',0):,}</td>" +
