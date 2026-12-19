@@ -40,6 +40,11 @@ STYLE = """
   footer { margin-top:44px; padding-top:18px; border-top:1px solid var(--line);
            font:12px/1.7 ui-monospace,Menlo,monospace; color:#6f7b8a; }
   code { font:12px/1.5 ui-monospace,Menlo,monospace; background:#1a2028; padding:1px 5px; border-radius:4px; }
+
+  .audio { display:flex; gap:14px; align-items:center; margin-top:16px; border:1px solid var(--line);
+           background:var(--panel); border-radius:10px; padding:12px 14px; flex-wrap:wrap; }
+  .audio audio { height:36px; width:320px; max-width:100%; }
+  .audio .cap { font:11px/1.6 ui-monospace,Menlo,monospace; color:#6f7b8a; max-width:520px; }
   @media (max-width:720px){ h1{font-size:26px} }
 """
 
@@ -98,7 +103,11 @@ def render_page(r):
         <div class="cell"><div class="n bad">{100*rejected/total:.1f}%</div><div class="l">rejected ({rejected:,})</div></div>
         <div class="cell"><div class="n bad">{100*plat.get('Applied',0)/total:.1f}%</div><div class="l">still sitting on Applied ({plat.get('Applied',0):,})</div></div>
       </div>
-      {funnel_bar(plat, total)}
+      <div class="audio">
+    <audio controls preload="none" src="audio/headline.mp3"></audio>
+    <div class="cap">A spoken read of the four numbers above, 17 seconds. Voice generated with ElevenLabs before the event and committed as <code>docs/audio/headline.mp3</code>, so the page plays a static file: no server, no key, nothing generated at load time.</div>
+  </div>
+  {funnel_bar(plat, total)}
       <div class="legend"><span style="--c:#2f6f3f">shortlisted</span><span>downloaded</span><span>viewed</span><span>rejected</span><span>applied, untouched</span></div>
       <p class="sub" style="margin-top:12px">One in five applications ever gets a recruiter action. Sixteen in a thousand get shortlisted. That is the market the posting is hiding, measured across {total:,} applications rather than asserted.</p>
     
