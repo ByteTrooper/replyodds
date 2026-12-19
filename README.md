@@ -40,10 +40,20 @@ python3 -m replyodds live --job JOB_ID --token tg_...
 
 Open the page, paste the key into the panel at the bottom, paste a job id from any hirist URL, press Fetch. The page calls `get_job`, `get_company`, and recomputes the funnel from the server's own numbers. The key stays in the tab's memory: no storage, no cookie, no log.
 
+## Where the numbers come from
+
+Every number on the page is real output from the hirist MCP, pulled once by `tools/pull_mcp.py` and committed
+as `fixtures/hirist.json`. The key is read from `HIRIST_TOKEN` at pull time and is never written to a file, a
+commit, a page or a log line. The page renders from the committed JSON with `tools/build_page.py`, so a judge
+can rerun it and get the same page with no network and no key.
+
+Jobs, skills, salaries and application outcomes are real. Company, institute and person names in that dataset
+are fictional, and are shown as they came back.
+
 ## What is real, and what is not
 
 - **The arithmetic is real and tested.** Wilson intervals, funnel rates, percentile, odds. `replyodds/stats.py`, 28 tests.
-- **The fixture is invented, and says so.** `fixtures/example.json` is shaped like the MCP response this build expects, so the page has something to render before a key is pasted. The page prints a banner saying exactly that, and the live panel replaces it with the server's answer.
+- **The page is real data now.** `fixtures/hirist.json` is actual MCP output. `fixtures/example.json` remains only as the unit-test fixture for the arithmetic, and is labelled as invented.
 - **The tool names came from a public README, not from the server's docs.** `get_job`, `get_company`, `match_candidates_to_job` with `only_applicants`, `skill_market_insights`, from another attendee's techground build (github.com/Lokendra-egov/fairshot, read 19 December 2026). They have not been exercised against the live server from here, because the key is handed out at the venue door.
 - **What was verified about the server:** it is reachable, it speaks JSON-RPC over HTTP, and a keyless request comes back with `{"code":-32001,"message":"Missing or invalid API key"}`. That was measured from a browser on the live page today, so the call path works and only the key is missing.
 - **The applicant pool is anonymised by the server.** The page shows a score, a rank and an outcome, never a person. If the server ever returns identities, this page must not be used as it is.

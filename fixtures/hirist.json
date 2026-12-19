@@ -1,0 +1,2346 @@
+{
+ "pulled_at": "2026-12-19T09:13:38Z",
+ "source": "hirist MCP (tools: run_sql, search_jobs, match_candidates_to_job, skill_market_insights, hiring_trends)",
+ "platform": [
+  {
+   "status": "Applied",
+   "n": 1156091
+  },
+  {
+   "status": "Viewed",
+   "n": 94560
+  },
+  {
+   "status": "Shortlisted",
+   "n": 22144
+  },
+  {
+   "status": "Rejected",
+   "n": 101080
+  },
+  {
+   "status": "Saved",
+   "n": 4188
+  },
+  {
+   "status": "Downloaded",
+   "n": 31949
+  },
+  {
+   "status": "Other",
+   "n": 2992
+  }
+ ],
+ "jobs": [
+  {
+   "id": 86857,
+   "title": "TypeScript/React.js (1-9 yrs)",
+   "applications_count": 2376,
+   "min_salary_lpa": 6,
+   "max_salary_lpa": 53,
+   "salary_disclosed": 1,
+   "min_experience_yrs": 1,
+   "max_experience_yrs": 9,
+   "company": "Selaverse Data",
+   "status_counts": {
+    "Applied": 107,
+    "Viewed": 2269
+   },
+   "pool": {
+    "job_skills": [
+     "Algorithm",
+     "API",
+     "Cloud",
+     "Data Structure",
+     "Java",
+     "Microservices Architecture",
+     "Node.js",
+     "React.js",
+     "Spring Boot",
+     "SQL",
+     "TypeScript"
+    ],
+    "applicants": [
+     {
+      "score": 77,
+      "outcome": null
+     },
+     {
+      "score": 77,
+      "outcome": null
+     },
+     {
+      "score": 77,
+      "outcome": null
+     },
+     {
+      "score": 77,
+      "outcome": null
+     },
+     {
+      "score": 74,
+      "outcome": null
+     },
+     {
+      "score": 74,
+      "outcome": null
+     },
+     {
+      "score": 74,
+      "outcome": null
+     },
+     {
+      "score": 74,
+      "outcome": null
+     },
+     {
+      "score": 74,
+      "outcome": null
+     },
+     {
+      "score": 74,
+      "outcome": null
+     },
+     {
+      "score": 74,
+      "outcome": null
+     },
+     {
+      "score": 71,
+      "outcome": null
+     },
+     {
+      "score": 71,
+      "outcome": null
+     },
+     {
+      "score": 71,
+      "outcome": null
+     },
+     {
+      "score": 71,
+      "outcome": null
+     },
+     {
+      "score": 71,
+      "outcome": null
+     },
+     {
+      "score": 71,
+      "outcome": null
+     },
+     {
+      "score": 71,
+      "outcome": null
+     },
+     {
+      "score": 71,
+      "outcome": null
+     },
+     {
+      "score": 71,
+      "outcome": null
+     },
+     {
+      "score": 71,
+      "outcome": null
+     },
+     {
+      "score": 71,
+      "outcome": null
+     },
+     {
+      "score": 71,
+      "outcome": null
+     },
+     {
+      "score": 71,
+      "outcome": null
+     },
+     {
+      "score": 71,
+      "outcome": null
+     },
+     {
+      "score": 71,
+      "outcome": null
+     },
+     {
+      "score": 71,
+      "outcome": null
+     },
+     {
+      "score": 71,
+      "outcome": null
+     },
+     {
+      "score": 71,
+      "outcome": null
+     },
+     {
+      "score": 71,
+      "outcome": null
+     },
+     {
+      "score": 71,
+      "outcome": null
+     },
+     {
+      "score": 71,
+      "outcome": null
+     },
+     {
+      "score": 71,
+      "outcome": null
+     },
+     {
+      "score": 71,
+      "outcome": null
+     },
+     {
+      "score": 68,
+      "outcome": null
+     },
+     {
+      "score": 68,
+      "outcome": null
+     },
+     {
+      "score": 68,
+      "outcome": null
+     },
+     {
+      "score": 68,
+      "outcome": null
+     },
+     {
+      "score": 68,
+      "outcome": null
+     },
+     {
+      "score": 68,
+      "outcome": null
+     },
+     {
+      "score": 68,
+      "outcome": null
+     },
+     {
+      "score": 68,
+      "outcome": null
+     },
+     {
+      "score": 68,
+      "outcome": null
+     },
+     {
+      "score": 68,
+      "outcome": null
+     },
+     {
+      "score": 68,
+      "outcome": null
+     },
+     {
+      "score": 68,
+      "outcome": null
+     },
+     {
+      "score": 68,
+      "outcome": null
+     },
+     {
+      "score": 68,
+      "outcome": null
+     },
+     {
+      "score": 68,
+      "outcome": null
+     },
+     {
+      "score": 68,
+      "outcome": null
+     }
+    ]
+   }
+  },
+  {
+   "id": 13268,
+   "title": "Frontend Developer - React.js Framework (0-2 yrs)",
+   "applications_count": 1945,
+   "min_salary_lpa": 7,
+   "max_salary_lpa": 15,
+   "salary_disclosed": 1,
+   "min_experience_yrs": 0,
+   "max_experience_yrs": 2,
+   "company": "Kairopoint Networks",
+   "status_counts": {
+    "Applied": 1909,
+    "Viewed": 17,
+    "Downloaded": 19
+   },
+   "pool": {
+    "job_skills": [
+     "CSS",
+     "Frontend Architecture",
+     "HTML",
+     "Javascript",
+     "React.js",
+     "Redux",
+     "REST API",
+     "UI"
+    ],
+    "applicants": [
+     {
+      "score": 87,
+      "outcome": null
+     },
+     {
+      "score": 87,
+      "outcome": null
+     },
+     {
+      "score": 87,
+      "outcome": null
+     },
+     {
+      "score": 83,
+      "outcome": null
+     },
+     {
+      "score": 83,
+      "outcome": null
+     },
+     {
+      "score": 83,
+      "outcome": null
+     },
+     {
+      "score": 83,
+      "outcome": null
+     },
+     {
+      "score": 83,
+      "outcome": null
+     },
+     {
+      "score": 83,
+      "outcome": null
+     },
+     {
+      "score": 83,
+      "outcome": null
+     },
+     {
+      "score": 83,
+      "outcome": null
+     },
+     {
+      "score": 83,
+      "outcome": null
+     },
+     {
+      "score": 83,
+      "outcome": null
+     },
+     {
+      "score": 83,
+      "outcome": null
+     },
+     {
+      "score": 83,
+      "outcome": null
+     },
+     {
+      "score": 79,
+      "outcome": null
+     },
+     {
+      "score": 79,
+      "outcome": null
+     },
+     {
+      "score": 79,
+      "outcome": null
+     },
+     {
+      "score": 79,
+      "outcome": null
+     },
+     {
+      "score": 79,
+      "outcome": null
+     },
+     {
+      "score": 79,
+      "outcome": null
+     },
+     {
+      "score": 79,
+      "outcome": null
+     },
+     {
+      "score": 79,
+      "outcome": null
+     },
+     {
+      "score": 79,
+      "outcome": null
+     },
+     {
+      "score": 79,
+      "outcome": null
+     },
+     {
+      "score": 79,
+      "outcome": null
+     },
+     {
+      "score": 79,
+      "outcome": null
+     },
+     {
+      "score": 79,
+      "outcome": null
+     },
+     {
+      "score": 79,
+      "outcome": null
+     },
+     {
+      "score": 79,
+      "outcome": null
+     },
+     {
+      "score": 79,
+      "outcome": null
+     },
+     {
+      "score": 79,
+      "outcome": null
+     },
+     {
+      "score": 79,
+      "outcome": null
+     },
+     {
+      "score": 79,
+      "outcome": null
+     },
+     {
+      "score": 79,
+      "outcome": null
+     },
+     {
+      "score": 79,
+      "outcome": null
+     },
+     {
+      "score": 79,
+      "outcome": null
+     },
+     {
+      "score": 79,
+      "outcome": null
+     },
+     {
+      "score": 79,
+      "outcome": null
+     },
+     {
+      "score": 79,
+      "outcome": null
+     },
+     {
+      "score": 79,
+      "outcome": null
+     },
+     {
+      "score": 79,
+      "outcome": null
+     },
+     {
+      "score": 79,
+      "outcome": null
+     },
+     {
+      "score": 79,
+      "outcome": null
+     },
+     {
+      "score": 79,
+      "outcome": null
+     },
+     {
+      "score": 79,
+      "outcome": null
+     },
+     {
+      "score": 79,
+      "outcome": null
+     },
+     {
+      "score": 79,
+      "outcome": null
+     },
+     {
+      "score": 79,
+      "outcome": null
+     },
+     {
+      "score": 79,
+      "outcome": null
+     }
+    ]
+   }
+  },
+  {
+   "id": 64930,
+   "title": "Principal Data Scientist/Senior Data Scientist/Data Scientist - NLP/Machine Learning (0-7 yrs)",
+   "applications_count": 1805,
+   "min_salary_lpa": 10,
+   "max_salary_lpa": 80,
+   "salary_disclosed": 1,
+   "min_experience_yrs": 0,
+   "max_experience_yrs": 7,
+   "company": "Fernfield Global",
+   "status_counts": {
+    "Applied": 1805
+   },
+   "pool": {
+    "job_skills": [
+     "Artificial Intelligence",
+     "Data Modeling",
+     "Data Science",
+     "Data Scientist",
+     "Deep Learning",
+     "Machine Learning",
+     "NLP",
+     "Numpy",
+     "Python",
+     "Tensorflow"
+    ],
+    "applicants": [
+     {
+      "score": 90,
+      "outcome": null
+     },
+     {
+      "score": 86,
+      "outcome": null
+     },
+     {
+      "score": 86,
+      "outcome": null
+     },
+     {
+      "score": 83,
+      "outcome": null
+     },
+     {
+      "score": 83,
+      "outcome": null
+     },
+     {
+      "score": 83,
+      "outcome": null
+     },
+     {
+      "score": 83,
+      "outcome": null
+     },
+     {
+      "score": 83,
+      "outcome": null
+     },
+     {
+      "score": 83,
+      "outcome": null
+     },
+     {
+      "score": 83,
+      "outcome": null
+     },
+     {
+      "score": 83,
+      "outcome": null
+     },
+     {
+      "score": 79,
+      "outcome": null
+     },
+     {
+      "score": 79,
+      "outcome": null
+     },
+     {
+      "score": 79,
+      "outcome": null
+     },
+     {
+      "score": 79,
+      "outcome": null
+     },
+     {
+      "score": 79,
+      "outcome": null
+     },
+     {
+      "score": 79,
+      "outcome": null
+     },
+     {
+      "score": 77,
+      "outcome": null
+     },
+     {
+      "score": 76,
+      "outcome": null
+     },
+     {
+      "score": 76,
+      "outcome": null
+     },
+     {
+      "score": 76,
+      "outcome": null
+     },
+     {
+      "score": 76,
+      "outcome": null
+     },
+     {
+      "score": 76,
+      "outcome": null
+     },
+     {
+      "score": 76,
+      "outcome": null
+     },
+     {
+      "score": 76,
+      "outcome": null
+     },
+     {
+      "score": 76,
+      "outcome": null
+     },
+     {
+      "score": 76,
+      "outcome": null
+     },
+     {
+      "score": 76,
+      "outcome": null
+     },
+     {
+      "score": 76,
+      "outcome": null
+     },
+     {
+      "score": 76,
+      "outcome": null
+     },
+     {
+      "score": 76,
+      "outcome": null
+     },
+     {
+      "score": 76,
+      "outcome": null
+     },
+     {
+      "score": 76,
+      "outcome": null
+     },
+     {
+      "score": 73,
+      "outcome": null
+     },
+     {
+      "score": 73,
+      "outcome": null
+     },
+     {
+      "score": 73,
+      "outcome": null
+     },
+     {
+      "score": 73,
+      "outcome": null
+     },
+     {
+      "score": 73,
+      "outcome": null
+     },
+     {
+      "score": 73,
+      "outcome": null
+     },
+     {
+      "score": 73,
+      "outcome": null
+     },
+     {
+      "score": 73,
+      "outcome": null
+     },
+     {
+      "score": 73,
+      "outcome": null
+     },
+     {
+      "score": 73,
+      "outcome": null
+     },
+     {
+      "score": 73,
+      "outcome": null
+     },
+     {
+      "score": 72,
+      "outcome": null
+     },
+     {
+      "score": 72,
+      "outcome": null
+     },
+     {
+      "score": 72,
+      "outcome": null
+     },
+     {
+      "score": 72,
+      "outcome": null
+     },
+     {
+      "score": 72,
+      "outcome": null
+     },
+     {
+      "score": 72,
+      "outcome": null
+     }
+    ]
+   }
+  },
+  {
+   "id": 87170,
+   "title": "SQL/Python (1-16 yrs)",
+   "applications_count": 1729,
+   "min_salary_lpa": 8,
+   "max_salary_lpa": 84,
+   "salary_disclosed": 1,
+   "min_experience_yrs": 1,
+   "max_experience_yrs": 16,
+   "company": "Selaverse Data",
+   "status_counts": {
+    "Applied": 80,
+    "Viewed": 1648,
+    "Shortlisted": 1
+   },
+   "pool": {
+    "job_skills": [
+     "Data Analytics",
+     "Data Mining",
+     "Data Modeling",
+     "Data Science",
+     "Data Scientist",
+     "Machine Learning",
+     "Python",
+     "Spark",
+     "SQL",
+     "Statistical Modeling",
+     "Tensorflow"
+    ],
+    "applicants": [
+     {
+      "score": 68,
+      "outcome": null
+     },
+     {
+      "score": 68,
+      "outcome": null
+     },
+     {
+      "score": 63,
+      "outcome": null
+     },
+     {
+      "score": 63,
+      "outcome": null
+     },
+     {
+      "score": 63,
+      "outcome": null
+     },
+     {
+      "score": 63,
+      "outcome": null
+     },
+     {
+      "score": 63,
+      "outcome": null
+     },
+     {
+      "score": 62,
+      "outcome": null
+     },
+     {
+      "score": 62,
+      "outcome": null
+     },
+     {
+      "score": 62,
+      "outcome": null
+     },
+     {
+      "score": 62,
+      "outcome": null
+     },
+     {
+      "score": 62,
+      "outcome": null
+     },
+     {
+      "score": 59,
+      "outcome": null
+     },
+     {
+      "score": 59,
+      "outcome": null
+     },
+     {
+      "score": 59,
+      "outcome": null
+     },
+     {
+      "score": 59,
+      "outcome": null
+     },
+     {
+      "score": 59,
+      "outcome": null
+     },
+     {
+      "score": 59,
+      "outcome": null
+     },
+     {
+      "score": 59,
+      "outcome": null
+     },
+     {
+      "score": 59,
+      "outcome": null
+     },
+     {
+      "score": 59,
+      "outcome": null
+     },
+     {
+      "score": 59,
+      "outcome": null
+     },
+     {
+      "score": 59,
+      "outcome": null
+     },
+     {
+      "score": 57,
+      "outcome": null
+     },
+     {
+      "score": 57,
+      "outcome": null
+     },
+     {
+      "score": 57,
+      "outcome": null
+     },
+     {
+      "score": 56,
+      "outcome": null
+     },
+     {
+      "score": 56,
+      "outcome": null
+     },
+     {
+      "score": 56,
+      "outcome": null
+     },
+     {
+      "score": 56,
+      "outcome": null
+     },
+     {
+      "score": 56,
+      "outcome": null
+     },
+     {
+      "score": 56,
+      "outcome": null
+     },
+     {
+      "score": 56,
+      "outcome": null
+     },
+     {
+      "score": 56,
+      "outcome": null
+     },
+     {
+      "score": 56,
+      "outcome": null
+     },
+     {
+      "score": 56,
+      "outcome": null
+     },
+     {
+      "score": 56,
+      "outcome": null
+     },
+     {
+      "score": 56,
+      "outcome": null
+     },
+     {
+      "score": 56,
+      "outcome": null
+     },
+     {
+      "score": 56,
+      "outcome": null
+     },
+     {
+      "score": 56,
+      "outcome": null
+     },
+     {
+      "score": 56,
+      "outcome": null
+     },
+     {
+      "score": 56,
+      "outcome": null
+     },
+     {
+      "score": 56,
+      "outcome": null
+     },
+     {
+      "score": 54,
+      "outcome": null
+     },
+     {
+      "score": 54,
+      "outcome": null
+     },
+     {
+      "score": 54,
+      "outcome": null
+     },
+     {
+      "score": 54,
+      "outcome": null
+     },
+     {
+      "score": 53,
+      "outcome": null
+     },
+     {
+      "score": 53,
+      "outcome": null
+     }
+    ]
+   }
+  },
+  {
+   "id": 123984,
+   "title": "Software Developer - Python/Django/Flask (1-3 yrs)",
+   "applications_count": 1533,
+   "min_salary_lpa": 7,
+   "max_salary_lpa": 10,
+   "salary_disclosed": 1,
+   "min_experience_yrs": 1,
+   "max_experience_yrs": 3,
+   "company": "Magnatech Group",
+   "status_counts": {
+    "Applied": 35,
+    "Shortlisted": 48,
+    "Rejected": 1450
+   },
+   "pool": null
+  },
+  {
+   "id": 122577,
+   "title": "Deep Learning (0-4 yrs)",
+   "applications_count": 1422,
+   "min_salary_lpa": 13,
+   "max_salary_lpa": 33,
+   "salary_disclosed": 1,
+   "min_experience_yrs": 0,
+   "max_experience_yrs": 4,
+   "company": "Paripath",
+   "status_counts": {
+    "Applied": 1399,
+    "Viewed": 14,
+    "Rejected": 6,
+    "Downloaded": 3
+   },
+   "pool": null
+  },
+  {
+   "id": 122144,
+   "title": "Javascript (0-1 yrs)",
+   "applications_count": 1379,
+   "min_salary_lpa": 3,
+   "max_salary_lpa": 8,
+   "salary_disclosed": 1,
+   "min_experience_yrs": 0,
+   "max_experience_yrs": 1,
+   "company": "Nimbupulse Cloud",
+   "status_counts": {
+    "Applied": 953,
+    "Viewed": 409,
+    "Shortlisted": 2,
+    "Rejected": 2,
+    "Downloaded": 13
+   },
+   "pool": null
+  },
+  {
+   "id": 120864,
+   "title": "HTML/CSS/Javascript (0-6 yrs)",
+   "applications_count": 1367,
+   "min_salary_lpa": 4,
+   "max_salary_lpa": 12,
+   "salary_disclosed": 1,
+   "min_experience_yrs": 0,
+   "max_experience_yrs": 6,
+   "company": "Nimbupulse Cloud",
+   "status_counts": {
+    "Applied": 746,
+    "Viewed": 606,
+    "Shortlisted": 2,
+    "Downloaded": 13
+   },
+   "pool": null
+  }
+ ],
+ "insights": {
+  "python_bengaluru": {
+   "skill": "Python",
+   "city": "Bengaluru",
+   "functional_area_id": null,
+   "demand": {
+    "total_jobs": 11370,
+    "active_jobs": 8545,
+    "avg_min_salary_lpa": 21.9,
+    "avg_max_salary_lpa": 34.2,
+    "avg_min_experience": 5.6,
+    "applications": 195369,
+    "monthly_postings": [
+     {
+      "month": "2025-01",
+      "jobs": 297
+     },
+     {
+      "month": "2025-02",
+      "jobs": 309
+     },
+     {
+      "month": "2025-03",
+      "jobs": 400
+     },
+     {
+      "month": "2025-04",
+      "jobs": 362
+     },
+     {
+      "month": "2025-05",
+      "jobs": 441
+     },
+     {
+      "month": "2025-06",
+      "jobs": 453
+     },
+     {
+      "month": "2025-07",
+      "jobs": 556
+     },
+     {
+      "month": "2025-08",
+      "jobs": 414
+     },
+     {
+      "month": "2025-09",
+      "jobs": 540
+     },
+     {
+      "month": "2025-10",
+      "jobs": 445
+     },
+     {
+      "month": "2025-11",
+      "jobs": 515
+     },
+     {
+      "month": "2025-12",
+      "jobs": 527
+     },
+     {
+      "month": "2026-01",
+      "jobs": 467
+     },
+     {
+      "month": "2026-02",
+      "jobs": 354
+     },
+     {
+      "month": "2026-03",
+      "jobs": 409
+     },
+     {
+      "month": "2026-04",
+      "jobs": 412
+     },
+     {
+      "month": "2026-05",
+      "jobs": 443
+     },
+     {
+      "month": "2026-06",
+      "jobs": 551
+     },
+     {
+      "month": "2026-07",
+      "jobs": 585
+     },
+     {
+      "month": "2026-08",
+      "jobs": 562
+     },
+     {
+      "month": "2026-09",
+      "jobs": 837
+     },
+     {
+      "month": "2026-10",
+      "jobs": 524
+     },
+     {
+      "month": "2026-11",
+      "jobs": 626
+     },
+     {
+      "month": "2026-12",
+      "jobs": 341
+     }
+    ]
+   },
+   "supply": {
+    "candidates": 6689,
+    "avg_experience_yrs": 3.5,
+    "expected_ctc_lpa": {
+     "p25": 5,
+     "median": 10,
+     "p75": 22,
+     "p90": 40
+    },
+    "candidates_per_active_job": 0.8
+   },
+   "top_hiring_companies": [
+    {
+     "company_id": 1186,
+     "company": "Fernhub Software",
+     "jobs": 29
+    },
+    {
+     "company_id": 4461,
+     "company": "Mosagrid Data",
+     "jobs": 24
+    },
+    {
+     "company_id": 1,
+     "company": "Taradyne Solutions",
+     "jobs": 23
+    },
+    {
+     "company_id": 6809,
+     "company": "Crestdex",
+     "jobs": 23
+    },
+    {
+     "company_id": 6641,
+     "company": "Clarhive Labs",
+     "jobs": 22
+    },
+    {
+     "company_id": 3150,
+     "company": "Ravastack Software",
+     "jobs": 22
+    },
+    {
+     "company_id": 1661,
+     "company": "Stellhub Global",
+     "jobs": 21
+    },
+    {
+     "company_id": 3111,
+     "company": "Stellgrid Innovations",
+     "jobs": 21
+    },
+    {
+     "company_id": 7221,
+     "company": "Quantanova",
+     "jobs": 21
+    },
+    {
+     "company_id": 4226,
+     "company": "Verdisense Digital",
+     "jobs": 20
+    }
+   ],
+   "frequently_paired_skills": [
+    {
+     "skill": "SQL",
+     "jobs": 3307
+    },
+    {
+     "skill": "Machine Learning",
+     "jobs": 2434
+    },
+    {
+     "skill": "AWS",
+     "jobs": 2323
+    },
+    {
+     "skill": "Artificial Intelligence",
+     "jobs": 2264
+    },
+    {
+     "skill": "LLM",
+     "jobs": 1794
+    },
+    {
+     "skill": "Java",
+     "jobs": 1745
+    },
+    {
+     "skill": "Data Engineering",
+     "jobs": 1552
+    },
+    {
+     "skill": "Generative AI",
+     "jobs": 1444
+    },
+    {
+     "skill": "Data Science",
+     "jobs": 1330
+    },
+    {
+     "skill": "ETL",
+     "jobs": 1211
+    },
+    {
+     "skill": "Microservices Architecture",
+     "jobs": 1132
+    },
+    {
+     "skill": "Full Stack",
+     "jobs": 1119
+    },
+    {
+     "skill": "Backend Architecture",
+     "jobs": 1047
+    },
+    {
+     "skill": "RAG",
+     "jobs": 960
+    },
+    {
+     "skill": "Data Scientist",
+     "jobs": 959
+    }
+   ]
+  },
+  "sql": {
+   "skill": "SQL",
+   "city": null,
+   "functional_area_id": null,
+   "demand": {
+    "total_jobs": 18477,
+    "active_jobs": 14165,
+    "avg_min_salary_lpa": 19.1,
+    "avg_max_salary_lpa": 29.8,
+    "avg_min_experience": 5.4,
+    "applications": 269141,
+    "monthly_postings": [
+     {
+      "month": "2025-01",
+      "jobs": 666
+     },
+     {
+      "month": "2025-02",
+      "jobs": 708
+     },
+     {
+      "month": "2025-03",
+      "jobs": 842
+     },
+     {
+      "month": "2025-04",
+      "jobs": 830
+     },
+     {
+      "month": "2025-05",
+      "jobs": 834
+     },
+     {
+      "month": "2025-06",
+      "jobs": 843
+     },
+     {
+      "month": "2025-07",
+      "jobs": 1011
+     },
+     {
+      "month": "2025-08",
+      "jobs": 841
+     },
+     {
+      "month": "2025-09",
+      "jobs": 978
+     },
+     {
+      "month": "2025-10",
+      "jobs": 796
+     },
+     {
+      "month": "2025-11",
+      "jobs": 963
+     },
+     {
+      "month": "2025-12",
+      "jobs": 949
+     },
+     {
+      "month": "2026-01",
+      "jobs": 895
+     },
+     {
+      "month": "2026-02",
+      "jobs": 568
+     },
+     {
+      "month": "2026-03",
+      "jobs": 576
+     },
+     {
+      "month": "2026-04",
+      "jobs": 585
+     },
+     {
+      "month": "2026-05",
+      "jobs": 594
+     },
+     {
+      "month": "2026-06",
+      "jobs": 679
+     },
+     {
+      "month": "2026-07",
+      "jobs": 804
+     },
+     {
+      "month": "2026-08",
+      "jobs": 807
+     },
+     {
+      "month": "2026-09",
+      "jobs": 1052
+     },
+     {
+      "month": "2026-10",
+      "jobs": 582
+     },
+     {
+      "month": "2026-11",
+      "jobs": 664
+     },
+     {
+      "month": "2026-12",
+      "jobs": 410
+     }
+    ]
+   },
+   "supply": {
+    "candidates": 22128,
+    "avg_experience_yrs": 3.2,
+    "expected_ctc_lpa": {
+     "p25": 5,
+     "median": 9,
+     "p75": 16,
+     "p90": 30
+    },
+    "candidates_per_active_job": 1.6
+   },
+   "top_hiring_companies": [
+    {
+     "company_id": 9105,
+     "company": "Emberdyne Solutions",
+     "jobs": 26
+    },
+    {
+     "company_id": 6641,
+     "company": "Clarhive Labs",
+     "jobs": 21
+    },
+    {
+     "company_id": 4684,
+     "company": "Navabyte Networks",
+     "jobs": 21
+    },
+    {
+     "company_id": 137,
+     "company": "Spireview",
+     "jobs": 21
+    },
+    {
+     "company_id": 6486,
+     "company": "Fluxloop Technologies",
+     "jobs": 20
+    },
+    {
+     "company_id": 49,
+     "company": "Junodyne Digital",
+     "jobs": 20
+    },
+    {
+     "company_id": 7221,
+     "company": "Quantanova",
+     "jobs": 20
+    },
+    {
+     "company_id": 4904,
+     "company": "Brightverse Retail",
+     "jobs": 19
+    },
+    {
+     "company_id": 7732,
+     "company": "Novalpulse Systems",
+     "jobs": 19
+    },
+    {
+     "company_id": 1090,
+     "company": "Ultaview Data",
+     "jobs": 19
+    }
+   ],
+   "frequently_paired_skills": [
+    {
+     "skill": "Python",
+     "jobs": 9221
+    },
+    {
+     "skill": "ETL",
+     "jobs": 4148
+    },
+    {
+     "skill": "Data Engineering",
+     "jobs": 4055
+    },
+    {
+     "skill": "Java",
+     "jobs": 2881
+    },
+    {
+     "skill": "Data Modeling",
+     "jobs": 2761
+    },
+    {
+     "skill": "Data Analytics",
+     "jobs": 2462
+    },
+    {
+     "skill": "AWS",
+     "jobs": 2454
+    },
+    {
+     "skill": "Data Pipeline",
+     "jobs": 2325
+    },
+    {
+     "skill": "NoSQL",
+     "jobs": 2225
+    },
+    {
+     "skill": "Microservices Architecture",
+     "jobs": 2087
+    },
+    {
+     "skill": "Data Warehousing",
+     "jobs": 2052
+    },
+    {
+     "skill": "Machine Learning",
+     "jobs": 1869
+    },
+    {
+     "skill": "Full Stack",
+     "jobs": 1701
+    },
+    {
+     "skill": "Javascript",
+     "jobs": 1699
+    },
+    {
+     "skill": "Power BI",
+     "jobs": 1649
+    }
+   ]
+  }
+ },
+ "trends": {
+  "data_through": "2026-12-15",
+  "jobs_per_month": [
+   {
+    "month": "2025-01",
+    "jobs": 4363,
+    "avg_max_salary_lpa": 26.8
+   },
+   {
+    "month": "2025-02",
+    "jobs": 4654,
+    "avg_max_salary_lpa": 27.1
+   },
+   {
+    "month": "2025-03",
+    "jobs": 5264,
+    "avg_max_salary_lpa": 26.8
+   },
+   {
+    "month": "2025-04",
+    "jobs": 5549,
+    "avg_max_salary_lpa": 27
+   },
+   {
+    "month": "2025-05",
+    "jobs": 5749,
+    "avg_max_salary_lpa": 26.6
+   },
+   {
+    "month": "2025-06",
+    "jobs": 5930,
+    "avg_max_salary_lpa": 26.2
+   },
+   {
+    "month": "2025-07",
+    "jobs": 7147,
+    "avg_max_salary_lpa": 27.3
+   },
+   {
+    "month": "2025-08",
+    "jobs": 5890,
+    "avg_max_salary_lpa": 27.3
+   },
+   {
+    "month": "2025-09",
+    "jobs": 6654,
+    "avg_max_salary_lpa": 27.4
+   },
+   {
+    "month": "2025-10",
+    "jobs": 5643,
+    "avg_max_salary_lpa": 26.3
+   },
+   {
+    "month": "2025-11",
+    "jobs": 6633,
+    "avg_max_salary_lpa": 27.3
+   },
+   {
+    "month": "2025-12",
+    "jobs": 6704,
+    "avg_max_salary_lpa": 27.8
+   },
+   {
+    "month": "2026-01",
+    "jobs": 6499,
+    "avg_max_salary_lpa": 28.2
+   },
+   {
+    "month": "2026-02",
+    "jobs": 3853,
+    "avg_max_salary_lpa": 33.5
+   },
+   {
+    "month": "2026-03",
+    "jobs": 3985,
+    "avg_max_salary_lpa": 36.4
+   },
+   {
+    "month": "2026-04",
+    "jobs": 3902,
+    "avg_max_salary_lpa": 36.3
+   },
+   {
+    "month": "2026-05",
+    "jobs": 4123,
+    "avg_max_salary_lpa": 36.6
+   },
+   {
+    "month": "2026-06",
+    "jobs": 5320,
+    "avg_max_salary_lpa": 37.2
+   },
+   {
+    "month": "2026-07",
+    "jobs": 5654,
+    "avg_max_salary_lpa": 37.8
+   },
+   {
+    "month": "2026-08",
+    "jobs": 4883,
+    "avg_max_salary_lpa": 38.4
+   },
+   {
+    "month": "2026-09",
+    "jobs": 6134,
+    "avg_max_salary_lpa": 38.3
+   },
+   {
+    "month": "2026-10",
+    "jobs": 4039,
+    "avg_max_salary_lpa": 38.8
+   },
+   {
+    "month": "2026-11",
+    "jobs": 4296,
+    "avg_max_salary_lpa": 37.9
+   },
+   {
+    "month": "2026-12",
+    "jobs": 2675,
+    "avg_max_salary_lpa": 38.5
+   }
+  ],
+  "applications_per_month": [
+   {
+    "month": "2014-08",
+    "applications": 7
+   },
+   {
+    "month": "2014-09",
+    "applications": 34
+   },
+   {
+    "month": "2014-10",
+    "applications": 14
+   },
+   {
+    "month": "2014-11",
+    "applications": 9
+   },
+   {
+    "month": "2014-12",
+    "applications": 10
+   },
+   {
+    "month": "2015-01",
+    "applications": 2
+   },
+   {
+    "month": "2015-02",
+    "applications": 4
+   },
+   {
+    "month": "2015-03",
+    "applications": 6
+   },
+   {
+    "month": "2015-04",
+    "applications": 6
+   },
+   {
+    "month": "2015-05",
+    "applications": 9
+   },
+   {
+    "month": "2015-06",
+    "applications": 4
+   },
+   {
+    "month": "2015-07",
+    "applications": 5
+   },
+   {
+    "month": "2015-08",
+    "applications": 4
+   },
+   {
+    "month": "2015-09",
+    "applications": 8
+   },
+   {
+    "month": "2015-10",
+    "applications": 10
+   },
+   {
+    "month": "2015-11",
+    "applications": 7
+   },
+   {
+    "month": "2015-12",
+    "applications": 8
+   },
+   {
+    "month": "2016-01",
+    "applications": 8
+   },
+   {
+    "month": "2016-02",
+    "applications": 5
+   },
+   {
+    "month": "2016-03",
+    "applications": 5
+   },
+   {
+    "month": "2016-04",
+    "applications": 2
+   },
+   {
+    "month": "2016-05",
+    "applications": 1
+   },
+   {
+    "month": "2016-06",
+    "applications": 1
+   },
+   {
+    "month": "2016-07",
+    "applications": 8
+   },
+   {
+    "month": "2016-08",
+    "applications": 4
+   },
+   {
+    "month": "2016-09",
+    "applications": 3
+   },
+   {
+    "month": "2016-10",
+    "applications": 3
+   },
+   {
+    "month": "2016-11",
+    "applications": 5
+   },
+   {
+    "month": "2016-12",
+    "applications": 6
+   },
+   {
+    "month": "2017-01",
+    "applications": 12
+   },
+   {
+    "month": "2017-02",
+    "applications": 15
+   },
+   {
+    "month": "2017-03",
+    "applications": 10
+   },
+   {
+    "month": "2017-04",
+    "applications": 1
+   },
+   {
+    "month": "2017-05",
+    "applications": 8
+   },
+   {
+    "month": "2017-06",
+    "applications": 19
+   },
+   {
+    "month": "2017-07",
+    "applications": 15
+   },
+   {
+    "month": "2017-08",
+    "applications": 13
+   },
+   {
+    "month": "2017-09",
+    "applications": 17
+   },
+   {
+    "month": "2017-10",
+    "applications": 9
+   },
+   {
+    "month": "2017-11",
+    "applications": 44
+   },
+   {
+    "month": "2017-12",
+    "applications": 21
+   },
+   {
+    "month": "2018-01",
+    "applications": 20
+   },
+   {
+    "month": "2018-02",
+    "applications": 8
+   },
+   {
+    "month": "2018-03",
+    "applications": 10
+   },
+   {
+    "month": "2018-04",
+    "applications": 11
+   },
+   {
+    "month": "2018-05",
+    "applications": 26
+   },
+   {
+    "month": "2018-06",
+    "applications": 24
+   },
+   {
+    "month": "2018-07",
+    "applications": 24
+   },
+   {
+    "month": "2018-08",
+    "applications": 49
+   },
+   {
+    "month": "2018-09",
+    "applications": 18
+   },
+   {
+    "month": "2018-10",
+    "applications": 22
+   },
+   {
+    "month": "2018-11",
+    "applications": 27
+   },
+   {
+    "month": "2018-12",
+    "applications": 40
+   },
+   {
+    "month": "2019-01",
+    "applications": 23
+   },
+   {
+    "month": "2019-02",
+    "applications": 23
+   },
+   {
+    "month": "2019-03",
+    "applications": 32
+   },
+   {
+    "month": "2019-04",
+    "applications": 41
+   },
+   {
+    "month": "2019-05",
+    "applications": 29
+   },
+   {
+    "month": "2019-06",
+    "applications": 31
+   },
+   {
+    "month": "2019-07",
+    "applications": 46
+   },
+   {
+    "month": "2019-08",
+    "applications": 47
+   },
+   {
+    "month": "2019-09",
+    "applications": 69
+   },
+   {
+    "month": "2019-10",
+    "applications": 41
+   },
+   {
+    "month": "2019-11",
+    "applications": 61
+   },
+   {
+    "month": "2019-12",
+    "applications": 61
+   },
+   {
+    "month": "2020-01",
+    "applications": 116
+   },
+   {
+    "month": "2020-02",
+    "applications": 100
+   },
+   {
+    "month": "2020-03",
+    "applications": 101
+   },
+   {
+    "month": "2020-04",
+    "applications": 116
+   },
+   {
+    "month": "2020-05",
+    "applications": 157
+   },
+   {
+    "month": "2020-06",
+    "applications": 158
+   },
+   {
+    "month": "2020-07",
+    "applications": 111
+   },
+   {
+    "month": "2020-08",
+    "applications": 120
+   },
+   {
+    "month": "2020-09",
+    "applications": 150
+   },
+   {
+    "month": "2020-10",
+    "applications": 101
+   },
+   {
+    "month": "2020-11",
+    "applications": 87
+   },
+   {
+    "month": "2020-12",
+    "applications": 121
+   },
+   {
+    "month": "2021-01",
+    "applications": 145
+   },
+   {
+    "month": "2021-02",
+    "applications": 247
+   },
+   {
+    "month": "2021-03",
+    "applications": 285
+   },
+   {
+    "month": "2021-04",
+    "applications": 201
+   },
+   {
+    "month": "2021-05",
+    "applications": 162
+   },
+   {
+    "month": "2021-06",
+    "applications": 136
+   },
+   {
+    "month": "2021-07",
+    "applications": 213
+   },
+   {
+    "month": "2021-08",
+    "applications": 173
+   },
+   {
+    "month": "2021-09",
+    "applications": 235
+   },
+   {
+    "month": "2021-10",
+    "applications": 214
+   },
+   {
+    "month": "2021-11",
+    "applications": 171
+   },
+   {
+    "month": "2021-12",
+    "applications": 197
+   },
+   {
+    "month": "2022-01",
+    "applications": 200
+   },
+   {
+    "month": "2022-02",
+    "applications": 164
+   },
+   {
+    "month": "2022-03",
+    "applications": 209
+   },
+   {
+    "month": "2022-04",
+    "applications": 160
+   },
+   {
+    "month": "2022-05",
+    "applications": 270
+   },
+   {
+    "month": "2022-06",
+    "applications": 208
+   },
+   {
+    "month": "2022-07",
+    "applications": 254
+   },
+   {
+    "month": "2022-08",
+    "applications": 345
+   },
+   {
+    "month": "2022-09",
+    "applications": 340
+   },
+   {
+    "month": "2022-10",
+    "applications": 438
+   },
+   {
+    "month": "2022-11",
+    "applications": 288
+   },
+   {
+    "month": "2022-12",
+    "applications": 448
+   },
+   {
+    "month": "2023-01",
+    "applications": 442
+   },
+   {
+    "month": "2023-02",
+    "applications": 465
+   },
+   {
+    "month": "2023-03",
+    "applications": 497
+   },
+   {
+    "month": "2023-04",
+    "applications": 587
+   },
+   {
+    "month": "2023-05",
+    "applications": 734
+   },
+   {
+    "month": "2023-06",
+    "applications": 881
+   },
+   {
+    "month": "2023-07",
+    "applications": 951
+   },
+   {
+    "month": "2023-08",
+    "applications": 824
+   },
+   {
+    "month": "2023-09",
+    "applications": 862
+   },
+   {
+    "month": "2023-10",
+    "applications": 1314
+   },
+   {
+    "month": "2023-11",
+    "applications": 1397
+   },
+   {
+    "month": "2023-12",
+    "applications": 1995
+   },
+   {
+    "month": "2024-01",
+    "applications": 2847
+   },
+   {
+    "month": "2024-02",
+    "applications": 2203
+   },
+   {
+    "month": "2024-03",
+    "applications": 2570
+   },
+   {
+    "month": "2024-04",
+    "applications": 2196
+   },
+   {
+    "month": "2024-05",
+    "applications": 3251
+   },
+   {
+    "month": "2024-06",
+    "applications": 2775
+   },
+   {
+    "month": "2024-07",
+    "applications": 3968
+   },
+   {
+    "month": "2024-08",
+    "applications": 4645
+   },
+   {
+    "month": "2024-09",
+    "applications": 5762
+   },
+   {
+    "month": "2024-10",
+    "applications": 6795
+   },
+   {
+    "month": "2024-11",
+    "applications": 5814
+   },
+   {
+    "month": "2024-12",
+    "applications": 7161
+   },
+   {
+    "month": "2025-01",
+    "applications": 32521
+   },
+   {
+    "month": "2025-02",
+    "applications": 35565
+   },
+   {
+    "month": "2025-03",
+    "applications": 50933
+   },
+   {
+    "month": "2025-04",
+    "applications": 51237
+   },
+   {
+    "month": "2025-05",
+    "applications": 53227
+   },
+   {
+    "month": "2025-06",
+    "applications": 54007
+   },
+   {
+    "month": "2025-07",
+    "applications": 63725
+   },
+   {
+    "month": "2025-08",
+    "applications": 50273
+   },
+   {
+    "month": "2025-09",
+    "applications": 52507
+   },
+   {
+    "month": "2025-10",
+    "applications": 38761
+   },
+   {
+    "month": "2025-11",
+    "applications": 44696
+   },
+   {
+    "month": "2025-12",
+    "applications": 58879
+   },
+   {
+    "month": "2026-01",
+    "applications": 68314
+   },
+   {
+    "month": "2026-02",
+    "applications": 59482
+   },
+   {
+    "month": "2026-03",
+    "applications": 51476
+   },
+   {
+    "month": "2026-04",
+    "applications": 44620
+   },
+   {
+    "month": "2026-05",
+    "applications": 45905
+   },
+   {
+    "month": "2026-06",
+    "applications": 50083
+   },
+   {
+    "month": "2026-07",
+    "applications": 60738
+   },
+   {
+    "month": "2026-08",
+    "applications": 60952
+   },
+   {
+    "month": "2026-09",
+    "applications": 87948
+   },
+   {
+    "month": "2026-10",
+    "applications": 91206
+   },
+   {
+    "month": "2026-11",
+    "applications": 83944
+   },
+   {
+    "month": "2026-12",
+    "applications": 52763
+   }
+  ],
+  "top_skills_in_active_jobs": [
+   {
+    "skill": "Python",
+    "jobs": 23262
+   },
+   {
+    "skill": "SQL",
+    "jobs": 14165
+   },
+   {
+    "skill": "Java",
+    "jobs": 13262
+   },
+   {
+    "skill": "AWS",
+    "jobs": 11718
+   },
+   {
+    "skill": "Javascript",
+    "jobs": 11365
+   },
+   {
+    "skill": "Microservices Architecture",
+    "jobs": 9415
+   }
+  ],
+  "rising_skills_last_90_days": [
+   {
+    "skill": "LlamaIndex",
+    "last_90d": 45,
+    "prev_90d": 0,
+    "growth_x": 46
+   },
+   {
+    "skill": "LLMOps",
+    "last_90d": 35,
+    "prev_90d": 0,
+    "growth_x": 36
+   },
+   {
+    "skill": "Incident Response",
+    "last_90d": 24,
+    "prev_90d": 0,
+    "growth_x": 25
+   },
+   {
+    "skill": "Floor Planning",
+    "last_90d": 29,
+    "prev_90d": 4,
+    "growth_x": 6
+   },
+   {
+    "skill": "Databricks",
+    "last_90d": 424,
+    "prev_90d": 71,
+    "growth_x": 5.9
+   },
+   {
+    "skill": "Delta Lake",
+    "last_90d": 102,
+    "prev_90d": 21,
+    "growth_x": 4.7
+   }
+  ],
+  "top_functional_areas": [
+   {
+    "functional_area": "Backend Development",
+    "jobs": 18329
+   },
+   {
+    "functional_area": "Full-Stack Development",
+    "jobs": 11566
+   },
+   {
+    "functional_area": "Functional / Technical Consulting",
+    "jobs": 8913
+   },
+   {
+    "functional_area": "Other Software Development",
+    "jobs": 8431
+   },
+   {
+    "functional_area": "QA & Testing",
+    "jobs": 7159
+   },
+   {
+    "functional_area": "Data Engineering",
+    "jobs": 6735
+   }
+  ],
+  "top_cities": [
+   {
+    "city": "Bengaluru / Bangalore",
+    "jobs": 41622
+   },
+   {
+    "city": "Hyderabad",
+    "jobs": 19438
+   },
+   {
+    "city": "Pune",
+    "jobs": 14972
+   },
+   {
+    "city": "Anywhere in India/Multiple Locations",
+    "jobs": 12650
+   },
+   {
+    "city": "Chennai",
+    "jobs": 10731
+   },
+   {
+    "city": "Gurgaon",
+    "jobs": 10615
+   }
+  ]
+ }
+}
