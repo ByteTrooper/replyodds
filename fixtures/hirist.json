@@ -2342,5 +2342,43 @@
     "jobs": 10615
    }
   ]
+ },
+ "company_shortlists": {
+  "pulled_at": "2026-12-19T09:48:09Z",
+  "source": "hirist MCP (tool: run_sql, companies with 50 or more applications, grouped by application volume)",
+  "total_companies": 5472,
+  "never_shortlisted": 3756,
+  "never_pct": 68.6,
+  "under_one_pct": 4424,
+  "bands": [
+   {
+    "band": "a_50_99",
+    "companies": 1823,
+    "never_shortlisted": 1462,
+    "never_pct": 80.2,
+    "applications": 131497
+   },
+   {
+    "band": "b_100_499",
+    "companies": 3149,
+    "never_shortlisted": 2101,
+    "never_pct": 66.7,
+    "applications": 675359
+   },
+   {
+    "band": "c_500_1999",
+    "companies": 464,
+    "never_shortlisted": 183,
+    "never_pct": 39.4,
+    "applications": 379781
+   },
+   {
+    "band": "d_2000_plus",
+    "companies": 36,
+    "never_shortlisted": 10,
+    "never_pct": 27.8,
+    "applications": 132358
+   }
+  ]
  }
 }

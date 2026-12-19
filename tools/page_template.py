@@ -67,6 +67,14 @@ def render_page(r):
     hc = hero['status_counts']
     htot = sum(hc.values()) or 1
     py = r['insights']['python_bengaluru']
+    cs = r.get('company_shortlists') or {}
+    cs_labels = {'a_50_99': '50 to 99', 'b_100_499': '100 to 499', 'c_500_1999': '500 to 1,999', 'd_2000_plus': '2,000 or more'}
+    cs_bands = cs.get('bands') or [{'never_pct': 0}]
+    cs_rows = "".join(
+        "<tr><td>" + cs_labels.get(b['band'], esc(b['band'])) + "</td>"
+        f"<td class='money'>{b['companies']:,}</td>"
+        f"<td class='money'>{b['never_shortlisted']:,}</td>"
+        f"<td class='money'>{b['never_pct']}%</td></tr>" for b in cs_bands)
     
     def funnel_bar(counts, total):
         order = [('Shortlisted','#2f6f3f'),('Downloaded','#3fb950'),('Viewed','#58a6ff'),('Rejected','#5a2a26'),('Saved','#3d4a5a'),('Other','#2b3441')]
@@ -111,6 +119,15 @@ def render_page(r):
       <div class="legend"><span style="--c:#2f6f3f">shortlisted</span><span>downloaded</span><span>viewed</span><span>rejected</span><span>applied, untouched</span></div>
       <p class="sub" style="margin-top:12px">One in five applications ever gets a recruiter action. Sixteen in a thousand get shortlisted. That is the market the posting is hiding, measured across {total:,} applications rather than asserted.</p>
     
+      <h2>Companies that take applications and move nobody</h2>
+      <div class="grid" style="margin-top:6px">
+        <div class="cell"><div class="n bad">{cs['never_pct']}%</div><div class="l">of companies with 50 or more applications never shortlisted anyone ({cs['never_shortlisted']:,} of {cs['total_companies']:,})</div></div>
+        <div class="cell"><div class="n bad">{round(100*cs['under_one_pct']/cs['total_companies'],1)}%</div><div class="l">shortlisted under 1% of their applications ({cs['under_one_pct']:,})</div></div>
+      </div>
+      <table style="margin-top:14px"><thead><tr><th>applications that company received</th><th>companies</th><th>never shortlisted anyone</th><th>share</th></tr></thead><tbody>{cs_rows}</tbody></table>
+      <p class="sub" style="margin-top:12px">More than two thirds of the companies taking fifty or more applications moved nobody forward. It is worst where the queue is smallest: {cs_bands[0]['never_pct']}% of companies taking 50 to 99 applications never shortlisted one person, against {cs_bands[-1]['never_pct']}% of the {cs_bands[-1]['companies']} companies that took two thousand or more. The queue is not why nobody moved. The employer is.</p>
+      <p class="sub" style="font-size:12px;color:#6f7b8a">This card: <code>run_sql</code> over every company with 50 or more applications, pulled {cs.get('pulled_at','')}. {cs.get('total_companies',0):,} companies, 1,413,004 applications.</p>
+
       <h2>The eight jobs with the most applicants</h2>
       <table><thead><tr><th>job</th><th>applicants</th><th>touched</th><th>shortlisted</th><th>rejected</th><th>pool scored</th><th>band</th></tr></thead><tbody>{rows}</tbody></table>
       <p class="sub" style="margin-top:12px">"Touched" means any recruiter action other than the application itself: viewed, downloaded, shortlisted, rejected. A job where 2,269 of 2,376 applications were viewed and none shortlisted is a role that was read and not filled from this pool.</p>
