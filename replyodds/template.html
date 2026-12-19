@@ -126,8 +126,8 @@ document.getElementById('cells').innerHTML = [
   ['never heard back', pct(F.ghost_rate), F.ghost_rate >= 0.6 ? 'bad' : 'mid', F.silence + ' of ' + F.applied + ' got silence'],
   ['your odds of a real conversation', pct(A.odds ? A.odds.value : 0), (A.odds && A.odds.value >= 0.15) ? 'mid' : 'bad',
    A.odds ? 'reply x move forward, given reply' : 'no funnel to compute from'],
-  ['your rank in the pool', A.rank ? pct(A.rank.percentile) : 'n/a', (A.rank && A.rank.percentile >= 0.7) ? 'good' : 'mid',
-   A.rank ? 'above ' + pct(A.rank.percentile) + ' of ' + A.rank.pool + ' applicants' : 'no pool data']
+  ['percentile in the pool', A.rank ? pct(A.rank.percentile) : 'n/a', (A.rank && A.rank.percentile >= 0.7) ? 'good' : 'mid',
+   A.rank ? 'higher is better: you score above ' + pct(A.rank.percentile) + ' of ' + A.rank.pool + ' applicants' : 'no pool data']
 ].map(([l, n, cls, note]) => '<div class="cell"><div class="n ' + cls + '">' + n + '</div><div class="l">' + l + '<br>' + note + '</div></div>').join('');
 
 document.getElementById('verdict').innerHTML = '<div class="lab">' + esc(A.verdict.label) + '</div><div class="line">' + esc(A.verdict.line) + '</div>';
