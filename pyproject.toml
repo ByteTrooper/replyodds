@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "replyodds"
+version = "0.1.0"
+description = "What actually happens after you apply: reply rates, silence, rank, and pay position."
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "Harshith C"}]
+keywords = ["hiring", "applicant-tracking", "statistics", "job-search"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: OS Independent",
+]
+
+[project.scripts]
+replyodds = "replyodds.cli:main"
+
+[tool.setuptools]
+packages = ["replyodds"]
+
+[tool.setuptools.package-data]
+replyodds = ["template.html"]

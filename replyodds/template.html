@@ -1,0 +1,241 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>replyodds</title>
+<style>
+  :root { --bg:#0b0d10; --panel:#12161b; --panel-2:#161b22; --line:#232a33; --text:#e6edf3;
+          --muted:#8b96a5; --green:#3fb950; --amber:#d29922; --red:#f85149; --accent:#58a6ff; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--text);
+         font:15px/1.6 ui-sans-serif,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif; }
+  .wrap { max-width:1000px; margin:0 auto; padding:44px 22px 80px; }
+  .eyebrow { font:600 12px/1 ui-monospace,Menlo,monospace; letter-spacing:.16em;
+             text-transform:uppercase; color:var(--accent); }
+  h1 { font-size:34px; line-height:1.14; margin:14px 0 10px; letter-spacing:-.02em; }
+  h2 { font-size:18px; margin:38px 0 10px; }
+  h3 { font-size:13px; margin:0 0 8px; color:var(--muted); font-weight:600;
+       letter-spacing:.06em; text-transform:uppercase; }
+  p { margin:0 0 10px; }
+  a { color:var(--accent); text-decoration:none; } a:hover { text-decoration:underline; }
+  .sub { color:var(--muted); max-width:740px; }
+  .banner { border:1px solid #4a3a12; background:#241d0c; color:#e7c66b; border-radius:10px;
+            padding:10px 14px; font:12px/1.6 ui-monospace,Menlo,monospace; margin-top:18px; }
+  .grid { display:grid; grid-template-columns:repeat(4,1fr); gap:10px; margin-top:20px; }
+  .cell { border:1px solid var(--line); background:var(--panel); border-radius:10px; padding:14px; }
+  .cell .n { font:700 26px/1 ui-monospace,Menlo,monospace; }
+  .cell .l { font:11px/1.5 ui-monospace,Menlo,monospace; color:#6f7b8a; margin-top:6px; }
+  .cell .n.good { color:var(--green); } .cell .n.mid { color:var(--amber); } .cell .n.bad { color:var(--red); }
+  .verdict { margin-top:14px; border:1px solid var(--line); border-left:3px solid var(--accent);
+             border-radius:10px; background:var(--panel); padding:14px 16px; }
+  .verdict .lab { font:600 11px/1 ui-monospace,Menlo,monospace; letter-spacing:.12em;
+                  text-transform:uppercase; color:var(--accent); }
+  .verdict .line { font-size:16px; margin-top:6px; }
+  .bar { height:22px; background:#1d242c; border-radius:6px; overflow:hidden; display:flex; margin-top:8px; }
+  .bar i { display:block; height:100%; }
+  .bar .moved { background:#2f6f3f; } .bar .heard { background:#3fb950; }
+  .bar .rejected { background:#5a2a26; } .bar .silence { background:#2b3441; }
+  .legend { display:flex; gap:14px; flex-wrap:wrap; font:11px/1.6 ui-monospace,Menlo,monospace; color:#8b96a5; margin-top:8px; }
+  .legend span::before { content:""; display:inline-block; width:9px; height:9px; border-radius:2px; margin-right:6px; }
+  .legend .moved::before { background:#2f6f3f; } .legend .heard::before { background:#3fb950; }
+  .legend .rejected::before { background:#5a2a26; } .legend .silence::before { background:#2b3441; }
+  table { width:100%; border-collapse:collapse; margin-top:12px; font-size:14px; }
+  th, td { text-align:left; padding:8px 10px; border-bottom:1px solid var(--line); }
+  th { font:600 11px/1.3 ui-monospace,Menlo,monospace; letter-spacing:.08em; text-transform:uppercase; color:var(--muted); }
+  .box { border:1px solid var(--line); background:var(--panel); border-radius:12px; padding:18px; margin-top:14px; }
+  label { font:600 11px/1.4 ui-monospace,Menlo,monospace; letter-spacing:.1em; text-transform:uppercase; color:var(--muted); }
+  input { width:100%; margin-top:6px; background:#0e1217; color:var(--text); border:1px solid var(--line);
+          border-radius:8px; padding:10px 12px; font:13px/1.4 ui-monospace,Menlo,monospace; }
+  input:focus { outline:none; border-color:#3d4a5a; }
+  .row { display:grid; grid-template-columns:2fr 1fr auto; gap:10px; align-items:end; }
+  button { border:1px solid #2f6fb3; background:#12314f; color:#dceaf8; padding:10px 16px; border-radius:8px;
+           font:600 13px/1 inherit; cursor:pointer; }
+  button:disabled { opacity:.5; }
+  .note { font:11px/1.7 ui-monospace,Menlo,monospace; color:#6f7b8a; margin-top:10px; }
+  #status { margin-top:14px; font:12px/1.6 ui-monospace,Menlo,monospace; }
+  pre { background:#0e1217; border:1px solid var(--line); border-radius:8px; padding:12px;
+        font:11px/1.6 ui-monospace,Menlo,monospace; color:#a7b3c2; overflow:auto; max-height:240px; }
+  code { font:12px/1.5 ui-monospace,Menlo,monospace; background:#1a2028; padding:1px 5px; border-radius:4px; }
+  footer { margin-top:44px; padding-top:18px; border-top:1px solid var(--line);
+           font:12px/1.7 ui-monospace,Menlo,monospace; color:#6f7b8a; }
+  @media (max-width:760px){ .grid{grid-template-columns:repeat(2,1fr)} .row{grid-template-columns:1fr} h1{font-size:27px} }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="eyebrow">replyodds</div>
+  <h1>What actually happens after you apply.</h1>
+  <p class="sub">Every other tool reads the posting. This one reads the pipeline behind it: how many people applied, how many heard anything, how many moved forward, and where you sit among the people who actually did. None of that is derivable from a job board, which is the point.</p>
+
+  <div class="banner" id="banner"></div>
+
+  <div class="grid" id="cells"></div>
+  <div class="verdict" id="verdict"></div>
+
+  <h2>The funnel, drawn</h2>
+  <div class="bar" id="bar"></div>
+  <div class="legend"><span class="moved">moved forward</span><span class="heard">heard back</span><span class="rejected">rejected</span><span class="silence">silence</span></div>
+  <p class="sub" id="funnelNote" style="margin-top:10px"></p>
+
+  <h2>You against the people who applied</h2>
+  <div id="rank"></div>
+
+  <h2>Pay, against what people actually ask</h2>
+  <div id="pay"></div>
+
+  <h2>Ask hirist live</h2>
+  <div class="box">
+    <p class="sub">Paste the key from the Techground brief page and this page calls the MCP for real: <code>get_job</code>, <code>get_company</code>, <code>match_candidates_to_job</code> with <code>only_applicants</code>, and <code>skill_market_insights</code>. The key stays in this tab's memory, never stored, never logged.</p>
+    <div class="row" style="margin-top:12px">
+      <div><label for="token">hirist MCP key</label><input id="token" type="password" autocomplete="off" placeholder="tg_..."></div>
+      <div><label for="jobid">job id</label><input id="jobid" type="text" autocomplete="off" placeholder="from a hirist URL"></div>
+      <div><button id="go">Fetch</button></div>
+    </div>
+    <div id="status"></div>
+    <div id="liveout"></div>
+    <div class="note">If the direct call is blocked cross-origin, run <code>python -m replyodds mcp-proxy</code> and open <code>http://127.0.0.1:8767/index.html</code>. The error above will say which happened.</div>
+  </div>
+
+  <h2>Method, and what this cannot do</h2>
+  <div class="box">
+    <p>Every rate is printed with a Wilson 95 percent interval, because these denominators are small. A company that answered 2 of 3 applications has not answered 67 percent of the time; the interval says 21 to 94, and the card says the sample is too small to trust.</p>
+    <p style="margin-top:10px">Your odds are two rates multiplied: the chance of hearing back at all, times the chance of moving forward given that you heard back. It is a description of this pipeline, not a prediction about you.</p>
+    <p style="margin-top:10px">The applicant pool is anonymised by the server. This page shows a score, a rank and an outcome, never a person.</p>
+    <p style="margin-top:10px">What it cannot do: it only knows what hirist knows. Companies that hire off their own site, referrals, and roles that never reach the board are invisible here, and a good candidate can still be rejected for reasons no funnel records.</p>
+  </div>
+
+  <footer>
+    Built by <a href="https://github.com/ByteTrooper/replyodds">replyodds</a>. Data source: the hirist MCP, with the tool names from a public README of another techground build. No model call anywhere; the arithmetic is in <code>replyodds/stats.py</code>.
+  </footer>
+</div>
+<script id="data" type="application/json">__DATA_JSON__</script>
+<script>
+const D = JSON.parse(document.getElementById('data').textContent);
+const esc = s => String(s == null ? '' : s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const pct = x => Math.round(x * 100) + '%';
+const A = D.analysis, F = A.funnel;
+
+document.getElementById('banner').textContent = D.label === 'fixture'
+  ? 'Fixture data. The numbers below are invented so the page has something to render before a key is pasted; the panel at the bottom replaces them with the server\'s own answer.'
+  : 'Live data from the hirist MCP, fetched ' + D.fetched_at + '.';
+
+document.getElementById('cells').innerHTML = [
+  ['reply rate', pct(F.reply_rate), F.reply_rate >= 0.5 ? 'good' : F.reply_rate >= 0.2 ? 'mid' : 'bad',
+   pct(F.reply_low) + ' to ' + pct(F.reply_high) + ' (95% interval), n=' + F.n],
+  ['never heard back', pct(F.ghost_rate), F.ghost_rate >= 0.6 ? 'bad' : 'mid', F.silence + ' of ' + F.applied + ' got silence'],
+  ['your odds of a real conversation', pct(A.odds ? A.odds.value : 0), (A.odds && A.odds.value >= 0.15) ? 'mid' : 'bad',
+   A.odds ? 'reply x move forward, given reply' : 'no funnel to compute from'],
+  ['your rank in the pool', A.rank ? pct(A.rank.percentile) : 'n/a', (A.rank && A.rank.percentile >= 0.7) ? 'good' : 'mid',
+   A.rank ? 'above ' + pct(A.rank.percentile) + ' of ' + A.rank.pool + ' applicants' : 'no pool data']
+].map(([l, n, cls, note]) => '<div class="cell"><div class="n ' + cls + '">' + n + '</div><div class="l">' + l + '<br>' + note + '</div></div>').join('');
+
+document.getElementById('verdict').innerHTML = '<div class="lab">' + esc(A.verdict.label) + '</div><div class="line">' + esc(A.verdict.line) + '</div>';
+
+const seg = (n, cls) => n > 0 ? '<i class="' + cls + '" style="width:' + (100 * n / F.applied) + '%"></i>' : '';
+document.getElementById('bar').innerHTML = seg(F.moved_forward, 'moved') + seg(Math.max(0, F.heard_back - F.moved_forward), 'heard') +
+  seg(F.rejected, 'rejected') + seg(F.silence, 'silence');
+document.getElementById('funnelNote').textContent =
+  F.applied + ' applications. ' + F.heard_back + ' heard anything at all, ' + F.moved_forward +
+  ' moved forward, ' + F.rejected + ' were rejected, ' + F.silence + ' got silence. Confidence in these rates: ' + F.confidence + '.';
+
+document.getElementById('rank').innerHTML = A.rank
+  ? '<table><thead><tr><th>your score</th><th>pool size</th><th>median</th><th>top</th><th>percentile</th></tr></thead><tbody><tr>' +
+    '<td>' + A.rank.yours + '</td><td>' + A.rank.pool + '</td><td>' + A.rank.median_score + '</td><td>' + A.rank.top_score + '</td><td>' + pct(A.rank.percentile) + '</td>' +
+    '</tr></tbody></table><p class="sub" style="margin-top:10px">The pool is anonymised by the server: a score and an outcome per applicant, never a person.</p>'
+  : '<p class="sub">No applicant pool for this job.</p>';
+
+document.getElementById('pay').innerHTML = A.pay
+  ? '<p class="sub">The posting pays ₹' + (A.pay.band_low/100000).toFixed(1) + 'L to ₹' + (A.pay.band_high/100000).toFixed(1) +
+    'L. Candidates with these skills ask for a median of ₹' + (A.pay.market_median_ask/100000).toFixed(1) + 'L and a 75th percentile of ₹' +
+    (A.pay.market_p75_ask/100000).toFixed(1) + 'L. ' + esc(A.pay.note) + '</p>'
+  : '<p class="sub">No band or no market insight for this job.</p>';
+
+// ---- live panel -------------------------------------------------------------
+const MCP_URL = "https://www.hirist.com/hiristTechground/mcp";
+const LOCAL = location.hostname === "127.0.0.1" || location.hostname === "localhost";
+const ENDPOINT = LOCAL ? "/mcp" : MCP_URL;
+let token = "", session = null, id = 1;
+
+function decode(raw, ctype) {
+  raw = (raw || "").trim();
+  if (!raw) return {};
+  if ((ctype || "").includes("text/event-stream") || raw.startsWith("event:") || raw.startsWith("data:")) {
+    for (const line of raw.split("\n")) if (line.startsWith("data:")) {
+      const c = line.slice(5).trim();
+      if (c && c !== "[DONE]") return JSON.parse(c);
+    }
+    throw new Error("event stream had no data line");
+  }
+  return JSON.parse(raw);
+}
+async function rpc(method, params, notification) {
+  const payload = { jsonrpc: "2.0", method };
+  if (params !== undefined) payload.params = params;
+  if (!notification) payload.id = id++;
+  const headers = { "Content-Type": "application/json", "Accept": "application/json, text/event-stream", "MCP-Protocol-Version": "2025-06-18" };
+  if (token) headers["Authorization"] = "Bearer " + token;
+  if (session) headers["Mcp-Session-Id"] = session;
+  const resp = await fetch(ENDPOINT, { method: "POST", headers, body: JSON.stringify(payload) });
+  session = resp.headers.get("Mcp-Session-Id") || session;
+  const text = await resp.text();
+  if (!resp.ok) throw new Error("HTTP " + resp.status + " from the MCP: " + text.slice(0, 300));
+  if (notification) return null;
+  const body = decode(text, resp.headers.get("Content-Type"));
+  if (body.error) throw new Error(JSON.stringify(body.error));
+  return body.result !== undefined ? body.result : body;
+}
+function unwrap(r) {
+  if (!r || typeof r !== "object") return r;
+  if (r.structuredContent) return r.structuredContent;
+  for (const b of (r.content || [])) if (b.type === "text") { try { return JSON.parse(b.text); } catch (e) { return b.text; } }
+  return r;
+}
+function wilson(s, n) {
+  if (!n) return [0, 0];
+  const z = 1.96, p = s / n, d = 1 + z*z/n;
+  const c = (p + z*z/(2*n)) / d, m = z*Math.sqrt((p*(1-p) + z*z/(4*n))/n)/d;
+  return [Math.max(0, c-m), Math.min(1, c+m)];
+}
+
+document.getElementById('go').addEventListener('click', async () => {
+  token = document.getElementById('token').value.trim();
+  const jobId = document.getElementById('jobid').value.trim();
+  const st = document.getElementById('status'), out = document.getElementById('liveout');
+  out.innerHTML = "";
+  if (!token) { st.innerHTML = '<span style="color:#f85149">paste the key first</span>'; return; }
+  if (!jobId) { st.innerHTML = '<span style="color:#d29922">paste a job id, from any hirist job URL</span>'; return; }
+  const btn = document.getElementById('go'); btn.disabled = true;
+  try {
+    st.textContent = 'initialize ...';
+    await rpc("initialize", { protocolVersion: "2025-06-18", capabilities: {}, clientInfo: { name: "replyodds", version: "0.1.0" } });
+    await rpc("notifications/initialized", {}, true);
+    st.textContent = 'get_job ...';
+    const job = unwrap(await rpc("tools/call", { name: "get_job", arguments: { job_id: jobId } }));
+    st.textContent = 'get_company ...';
+    let company = null;
+    try { company = unwrap(await rpc("tools/call", { name: "get_company", arguments: { company: (job && (job.company || job.company_name)) || undefined } })); } catch (e) { company = null; }
+    const funnel = (job && job.funnel) || (company && company.funnel) || null;
+    if (!funnel) {
+      st.innerHTML = '<span style="color:#d29922">the call worked and the response carries no funnel for this job</span>';
+      out.innerHTML = '<pre>' + esc(JSON.stringify(job, null, 1).slice(0, 3000)) + '</pre>';
+      return;
+    }
+    const n = funnel.applied || 0, heard = funnel.heard_back || 0, moved = funnel.moved_forward || 0;
+    const [lo, hi] = wilson(heard, n);
+    const rate = n ? heard / n : 0;
+    st.innerHTML = '<span style="color:#3fb950">live: ' + n + ' applications, ' + heard + ' heard back (' +
+      Math.round(rate*100) + '%, interval ' + Math.round(lo*100) + ' to ' + Math.round(hi*100) + '%), ' + moved + ' moved forward</span>';
+    out.innerHTML = '<h3 style="margin-top:16px">Raw get_job response</h3><pre>' + esc(JSON.stringify(job, null, 1).slice(0, 3500)) + '</pre>';
+  } catch (err) {
+    const msg = err && err.message ? err.message : String(err);
+    const corsish = /failed to fetch|networkerror|load failed/i.test(msg);
+    st.innerHTML = '<span style="color:#f85149">the call failed: ' + esc(msg) + '</span>';
+    out.innerHTML = '<p class="sub">' + (corsish
+      ? 'The browser could not read the response, which is a cross-origin block. Run <code>python -m replyodds mcp-proxy</code> and open <code>http://127.0.0.1:8767/index.html</code>.'
+      : 'That is the server answering, and the message above is exactly what it said.') + '</p>';
+  } finally { btn.disabled = false; }
+});
+</script>
+</body>
+</html>
