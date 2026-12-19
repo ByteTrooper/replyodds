@@ -1,0 +1,77 @@
+{
+ "label": "fixture",
+ "fetched_at": null,
+ "note": "Shaped like the hirist MCP response this build expects. The numbers are invented so the page has something to render before a key is pasted; the live panel replaces them with the server's own answer.",
+ "analysis": {
+  "job": {
+   "id": null,
+   "job_id": "demo-1",
+   "title": "Senior AI Engineer, Agentic AI",
+   "company": "Example Labs",
+   "location": "Bengaluru",
+   "salary": {
+    "min": 2000000,
+    "max": 5000000,
+    "currency": "INR"
+   },
+   "url": null
+  },
+  "funnel": {
+   "applied": 191,
+   "heard_back": 34,
+   "moved_forward": 12,
+   "rejected": 96,
+   "silence": 61,
+   "reply_rate": 0.178,
+   "reply_low": 0.13,
+   "reply_high": 0.238,
+   "move_rate": 0.063,
+   "move_low": 0.036,
+   "move_high": 0.107,
+   "ghost_rate": 0.319,
+   "n": 191,
+   "confidence": "strong"
+  },
+  "company_funnel": {
+   "applied": 412,
+   "heard_back": 88,
+   "moved_forward": 31,
+   "rejected": 210,
+   "silence": 114,
+   "reply_rate": 0.214,
+   "reply_low": 0.177,
+   "reply_high": 0.256,
+   "move_rate": 0.075,
+   "move_low": 0.054,
+   "move_high": 0.105,
+   "ghost_rate": 0.277,
+   "n": 412,
+   "confidence": "strong"
+  },
+  "rank": {
+   "yours": 78,
+   "pool": 12,
+   "percentile": 0.583,
+   "top_score": 91,
+   "median_score": 76
+  },
+  "pay": {
+   "band_low": 2000000,
+   "band_high": 5000000,
+   "market_median_ask": 2400000,
+   "market_p75_ask": 3200000,
+   "below_median": true,
+   "note": "The band starts below what candidates in this skill set ask for on median."
+  },
+  "odds": {
+   "value": 0.0628,
+   "reply_rate": 0.178,
+   "move_given_reply": 0.353,
+   "note": "34 of 191 applicants heard back at all, and 12 moved forward. Two rates multiplied is the honest number, not a vibe."
+  },
+  "verdict": {
+   "label": "thin odds",
+   "line": "Only 34 of 191 applicants heard back."
+  }
+ }
+}

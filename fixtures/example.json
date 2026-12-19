@@ -1,0 +1,34 @@
+{
+  "label": "fixture",
+  "note": "Shaped like the hirist MCP response this build expects. The numbers are invented so the page has something to render before a key is pasted; the live panel replaces them with the server's own answer.",
+  "job": {
+    "job_id": "demo-1",
+    "title": "Senior AI Engineer, Agentic AI",
+    "company": "Example Labs",
+    "location": "Bengaluru",
+    "salary": {"min": 2000000, "max": 5000000, "currency": "INR"},
+    "funnel": {"applied": 191, "heard_back": 34, "moved_forward": 12, "rejected": 96, "silence": 61}
+  },
+  "company": {
+    "name": "Example Labs",
+    "funnel": {"applied": 412, "heard_back": 88, "moved_forward": 31, "rejected": 210, "silence": 114}
+  },
+  "pool": {
+    "score": 78,
+    "applicants": [
+      {"score": 91, "outcome": "moved_forward"},
+      {"score": 88, "outcome": "rejected"},
+      {"score": 84, "outcome": "moved_forward"},
+      {"score": 81, "outcome": "silence"},
+      {"score": 79, "outcome": "moved_forward"},
+      {"score": 76, "outcome": "rejected"},
+      {"score": 72, "outcome": "silence"},
+      {"score": 70, "outcome": "moved_forward"},
+      {"score": 66, "outcome": "rejected"},
+      {"score": 61, "outcome": "silence"},
+      {"score": 58, "outcome": "rejected"},
+      {"score": 44, "outcome": "silence"}
+    ]
+  },
+  "insights": {"pay": {"median_ask": 2400000, "p75_ask": 3200000, "avg_max_band": 4800000}}
+}
